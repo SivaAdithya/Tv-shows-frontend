@@ -1,0 +1,23 @@
+.episode-content {
+  margin-top: 200px;
+}
+
+.episode-image img {
+  width: 100%;
+}
+.episode-content h4 {
+  margin-top: 15px;
+}
+
+.episode-time-info {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 50%;
+}
+
+.episode-link {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 0;
+}

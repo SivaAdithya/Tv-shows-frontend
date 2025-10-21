@@ -1,0 +1,50 @@
+.card-title {
+  background-color: white;
+}
+
+.card-body {
+  background-color: white;
+}
+
+.card-list {
+  background-color: white;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+}
+.card-list li {
+  margin-right: 1rem;
+  margin-left: -30px;
+}
+
+.card-list li {
+  background-color: white;
+  color: var(--black);
+}
+.card-link {
+  background-color: white;
+  text-decoration: none;
+  color: var(--light-blue);
+}
+
+.card-link :hover {
+  color: var(--dark-blue);
+}
+
+.card-img {
+  max-height: 300px;
+}
+
+.favorite {
+  color: red;
+  background-color: white;
+}
+
+.favorite:hover {
+  cursor: pointer;
+}
+
+.card-first-row {
+  display: flex;
+  justify-content: space-between;
+}
